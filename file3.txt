@@ -1,0 +1,10 @@
+test1 test2
+c23232
+s
+clear
+
+:wq
+nothinf works
+s
+clear
+
